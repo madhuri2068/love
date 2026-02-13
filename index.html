@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>chinnu munnu 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="passwordScreen" class="screen">
+    <h2>ENTER PASSWORD 💾</h2>
+    <input id="passwordInput" type="password" placeholder="password">
+    <button onclick="checkPassword()">START</button>
+    <p id="error"></p>
+</div>
+
+<!-- MAIN SCREEN -->
+<div id="gameScreen" class="hidden">
+
+    <!-- HEADER -->
+    <div class="header">chinnu munnu 💖</div>
+
+    <!-- MESSAGE -->
+    <div class="dialogue">
+        Hey you 😏<br>
+        I tried being normal…<br>
+        then I fell in love with you 😌<br>
+        So yes, this website exists because<br>
+        I love you a little too much.
+    </div>
+
+    <!-- COUNTDOWN HUD -->
+    <div id="timerHud">
+        <div id="timer">
+            <div class="time-box"><span id="days">0</span><small>D</small></div>
+            <div class="time-box"><span id="hours">0</span><small>H</small></div>
+            <div class="time-box"><span id="minutes">0</span><small>M</small></div>
+            <div class="time-box"><span id="seconds">0</span><small>S</small></div>
+        </div>
+        <div class="since-text">Since we are together!!</div>
+    </div>
+
+    <!-- SURPRISE -->
+    <button class="surprise-btn" onclick="showSurprise()">Click for a surprise 👀</button>
+
+    <!-- VALENTINE -->
+    <!-- VALENTINE SECTION WITH VIDEO -->
+<div class="valentine-container">
+
+    <!-- LEFT VIDEO -->
+    <video class="side-video" src="love2.mp4" autoplay loop muted></video>
+
+    <!-- RIGHT CONTENT -->
+    <div class="valentine-text">
+        <h2 class="question">Will you be my Valentine? 💘</h2>
+
+        <div class="buttons">
+            <button id="yesBtn" onclick="yesClicked()">YES 💖</button>
+            <button id="noBtn" onclick="noClicked()">NO 🙄</button>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+<!-- VIDEO SURPRISE OVERLAY -->
+<div id="videoOverlay" class="hidden video-overlay">
+    <video id="loveVideo" src="love.mp4"></video>
+</div>
+
+<!-- YES OVERLAY -->
+<div id="yesScreen" class="final hidden">
+    <div class="back-arrow" onclick="goBack()">←</div>
+    <div class="yes-text">I knew you would say YES 😌💖</div>
+    <h2 class="yes-text">I Love You</h2>
+</div>
+
+<!-- FINAL TAKEOVER -->
+<div id="finalMsg" class="final hidden">
+    I knew you would say YES 😌💖
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" src="love.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
